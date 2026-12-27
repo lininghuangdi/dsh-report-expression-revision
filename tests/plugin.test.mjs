@@ -24,7 +24,7 @@ test('manifest declares one dependency-free host bundle for this DSH version', (
   assert.equal(pkg.exports['./icon'], './icon.svg')
   assert.equal(pkg.icon, './icon.svg')
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml')
-  assert.equal(pkg.engines.dsh, '^0.3.0-rc.4')
+  assert.equal(pkg.engines.dsh, '^0.4.0-rc.1')
   assert.equal(pkg.dependencies, undefined)
   for (const item of ['index.js', 'lib', 'cordis.patch.yml', 'icon.svg', 'README.md']) {
     assert.ok(pkg.files.includes(item), `missing from package files: ${item}`)
