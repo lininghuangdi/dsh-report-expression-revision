@@ -2,9 +2,9 @@
 
 一个 DeepSeek Harness 的常驻中文表达与改稿插件。它把修改学习成果、课堂汇报和总结时反复确认的要求写成准则，在每次模型请求中带上。启用后自动生效，没有触发词，不新增工具。
 
-仓库地址：[lininghuangdi/dsh-报告的表达与修正](https://github.com/lininghuangdi/dsh-报告的表达与修正)
+仓库地址：[lininghuangdi/dsh-report-expression-revision](https://github.com/lininghuangdi/dsh-report-expression-revision)
 
-插件管理器中显示的名称是 `dsh-报告的表达与修正`。npm 与 pnpm 不接受中文包名，安装包的内部标识为 `dsh-report-expression-revision`。
+插件管理器中显示的名称是 `dsh-报告的表达与修正`。npm 与 pnpm 不接受中文包名，安装包的内部标识为 `dsh-report-expression-revision`。GitHub 也会把仓库标识中的中文转成连字符，因此远端仓库使用同一标识。
 
 ## 它约束什么
 
@@ -43,7 +43,7 @@
 在 DeepSeek Harness 的插件管理中启用或停用「dsh-报告的表达与修正」。也可以克隆源码后在本目录运行维护检查：
 
 ```powershell
-git clone "https://github.com/lininghuangdi/dsh-报告的表达与修正.git"
+git clone "https://github.com/lininghuangdi/dsh-report-expression-revision.git"
 cd dsh-报告的表达与修正
 node --test
 ```

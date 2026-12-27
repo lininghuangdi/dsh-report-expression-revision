@@ -40,13 +40,13 @@
     "chinese-writing",
     "editing"
   ],
-  "homepage": "https://github.com/lininghuangdi/dsh-报告的表达与修正#readme",
+  "homepage": "https://github.com/lininghuangdi/dsh-report-expression-revision#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lininghuangdi/dsh-报告的表达与修正.git"
+    "url": "git+https://github.com/lininghuangdi/dsh-report-expression-revision.git"
   },
   "bugs": {
-    "url": "https://github.com/lininghuangdi/dsh-报告的表达与修正/issues"
+    "url": "https://github.com/lininghuangdi/dsh-report-expression-revision/issues"
   },
   "license": "MIT"
 }
