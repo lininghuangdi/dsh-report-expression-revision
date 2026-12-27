@@ -1,0 +1,5 @@
+# dsh-report-expression-revision profile bundle
+# Contributes one always-on section to the active host systemPrompt service.
+- insert:
+    - id: dsh-report-expression-revision
+      name: dsh-report-expression-revision

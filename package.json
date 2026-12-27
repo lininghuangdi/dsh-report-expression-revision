@@ -1,0 +1,52 @@
+{
+  "name": "dsh-report-expression-revision",
+  "version": "1.1.0",
+  "description": "dsh-报告的表达与修正：常驻中文表达与改稿准则，让报告、总结和汇报直接说清对象、规则、条件与做法。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./guidance": "./lib/guidance.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "report-writing",
+    "chinese-writing",
+    "editing"
+  ],
+  "homepage": "https://github.com/lininghuangdi/dsh-报告的表达与修正#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lininghuangdi/dsh-报告的表达与修正.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lininghuangdi/dsh-报告的表达与修正/issues"
+  },
+  "license": "MIT"
+}
